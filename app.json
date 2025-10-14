@@ -1,0 +1,42 @@
+{
+    "expo": {
+        "name": "React Viro Samples",
+        "slug": "sample-app",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "icon": "./assets/icon.png",
+        "newArchEnabled": true,
+        "splash": {
+            "image": "./assets/splash-icon.png",
+            "resizeMode": "contain",
+            "backgroundColor": "#3d4753"
+        },
+        "ios": {
+            "supportsTablet": true,
+            "bundleIdentifier": "com.anonymous.virosamples"
+        },
+        "android": {
+            "adaptiveIcon": {
+                "foregroundImage": "./assets/adaptive-icon.png",
+                "backgroundColor": "#3d4753"
+            },
+            "edgeToEdgeEnabled": true,
+            "predictiveBackGestureEnabled": false,
+            "package": "com.anonymous.virosamples"
+        },
+        "plugins": [
+            [
+                "@reactvision/react-viro",
+                {
+                    "ios": {
+                        "cameraUsagePermission": "$(PRODUCT_NAME) uses your camera for AR experiences.",
+                        "microphoneUsagePermission": "$(PRODUCT_NAME) uses your microphone for AR experiences.",
+                        "photosPermission": "$(PRODUCT_NAME) would like to read photos for AR experiences.",
+                        "savephotosPermission": "$(PRODUCT_NAME) would like to save photos to your library during AR experiences."
+                    }
+                }
+            ],
+            "expo-asset"
+        ]
+    }
+}
